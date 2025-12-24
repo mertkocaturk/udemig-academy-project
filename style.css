@@ -1,0 +1,411 @@
+/* CSS TEST */
+/* body{
+    background-color: red;
+} */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    
+    
+}
+
+.banner{
+    min-height: 100vh;
+    width: 100vw;
+    background-image: linear-gradient(
+        rgba(4, 9, 30, 0.7),rgba(4,9,30,0.7)) ,url(./bannerarkaplan.png);
+    /* background-image arkaplana resim eklememize yarar. url den önce linear-gradient özelliğini kullanırsak resmin üzerine filtre çekebiliriz */
+    background-size: cover;  
+    /* cover kapsa anlamına gelir */
+    background-position: center;
+    
+
+    position: relative;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2% 6%;
+}
+
+.header img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.nav-links{
+   
+    /* flex:1 komutu seçilen elemanların alabileceği maximum alanı almasını sağlar */
+   flex: 1; 
+   text-align: right;
+}
+
+.nav-links ul{
+    display: flex;
+    justify-content: end;
+    list-style: none;
+    gap: 20px;
+
+}
+
+.nav-links ul li a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.menu-btn{
+    display: none;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+.text-box{
+    
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 90%;
+    color: white;
+    text-align: center;
+
+}
+
+.text-box h1{
+    font-size: 40px;
+}
+
+.text-box p{
+    margin: 10px 40px;
+}
+
+.banner-button{
+    padding: 12px 34px;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    cursor: pointer;
+    transition: all 0.4s;
+
+}
+
+.banner-button:hover{
+    background-color: #f44336;
+    border: 1px solid #f44336;
+}
+
+
+/* Kurslar Kısmı */
+
+.courses-area{
+    
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 100px;
+
+}
+
+.courses-area h1{
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.courses-area p{
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 10px;
+}
+
+.courses,.campuses,.educations-row,.testimonies-row{
+    display: flex;
+    
+    margin-top: 5%;
+    justify-content: space-between;
+}
+
+.course-card{
+    background-color: #fff3f3;
+    /* flex-basis => elemente içinde bulunduğu flexin % kaçını alacağını söyleyen komuttur. */
+    
+    flex-basis: 31%;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    transition: all 0.4s;
+    border-radius: 10px;
+
+}
+
+.course-card:hover{
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.4);
+}
+
+/* Kampüs Alanı */
+
+.campus,.educations,.testimonies{
+    
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.campus-card{
+    flex-basis: 32%;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    position: relative;
+
+    overflow: hidden;
+}
+.campus-card img{
+    width: 100%;
+    
+    
+    
+}
+
+.layer{
+    
+    
+    
+    position: absolute;
+    background-color: transparent;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: all 0.4s;
+    width: 100%
+    
+}
+
+.layer:hover{
+    
+    background-color: rgba(226, 0, 0, 0.7)
+    
+    
+    
+}
+
+/* istanbul stockholm paris yazıları */
+
+.layer h3{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    opacity: 0;
+    transition: all 0.5s;
+    color: white;
+    
+
+}
+
+.layer:hover h3{
+    bottom: 48%;
+    opacity: 1;
+}
+
+.campus-card:hover img{
+    scale: 1.2;
+}
+
+/* * Eğitimler Alanı */
+
+.education-card{
+    flex-basis: 31%;
+    
+    margin-bottom: 5%;
+    text-align: left;
+    
+}
+
+.education-card img{
+    width: 100%;
+    aspect-ratio: 3/2;
+
+    border-radius: 10px;
+}
+
+.education-card h3{
+    
+    margin-top: 16px;
+    margin-bottom: 10px;
+}
+
+.education-card p{
+    
+}
+
+.educations-row{
+    display: flex;
+    gap: 40px;
+}
+
+/* * Testimonies Alanı */
+.testimony-card{
+    display: flex;
+    gap: 30px;
+    flex-basis: 45%;
+    background-color: #fff3f3;
+    border-radius: 10px;
+    text-align: left;
+    border: 2px solid #f44336;
+    min-height: 300px;
+    margin: 0 auto;
+
+
+}
+.testimony-card img{
+    width: 40px;
+    height: 40px;
+    margin-left: 5px;
+    border-radius: 50%;
+    
+}
+
+.stars{
+    color: #f44336;
+    justify-content: end;
+    align-items: end;
+}
+
+.review{
+    display: flex;
+    flex-direction: column;
+    
+}
+.review h3{
+    justify-content: end;
+} 
+
+/* * Call To Action */
+
+.call-to-action{
+    border: 2px solid red;
+    width: 80%;
+    
+    margin: 100px auto;
+    
+    padding: 100px 0;
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)) ,
+    url('./call-to-action.jpg');
+
+    background-size: cover;
+    
+    background-position: center;
+    text-align: center;
+    border-radius: 10px;
+    
+}
+
+.call-to-action h1{
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+/* footer  */
+
+.footer{
+    text-align: center;
+    width: 100%;
+    padding: 30px 15px;
+}
+
+.footer h4{
+    margin: 20px 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.footer-description{
+    width: 90%;
+    margin: 20px auto;
+}
+
+.icons i{
+    
+    color: #f44336;
+    cursor: pointer;
+    margin: 0 13px;
+    padding: 20px 0;
+}
+
+.copyright{
+    font-size: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ^ RESPONSIVE DESIGN */
+
+/* * Responsive design kodları mutlaka CSS'in en altına yazılır. */
+
+@media (max-width: 700px) {
+    .courses{
+        flex-direction: column;
+        
+    }
+
+    .campuses{
+        flex-direction: column;
+    }
+
+    .educations-row{
+        flex-direction: column;
+    }
+    .nav-links ul{
+        display: none;
+    }
+    .text-box h1{
+        font-size: 25px;
+    }
+    .text-box p{
+        font-size: 12px;
+    }
+    .menu-btn{
+        display: inline;
+    }
+    .layer h3{
+        font-size: 25px;
+    }
+    .testimonies-row{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* * call to action */
+    .call-to-action h1{
+        font-size: 20px;
+    }
+}
